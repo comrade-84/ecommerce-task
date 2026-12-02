@@ -1,0 +1,111 @@
+export const products = [
+  {
+    id: "studio-headphones",
+    name: "Studio Headphones",
+    category: "Audio",
+    label: "Bestseller",
+    description: "Rich, balanced sound meets all-day comfort. These wireless headphones fold flat for easy travel and keep the noise out when you need to focus.",
+    price: 189,
+    originalPrice: 229,
+    rating: 4.9,
+    reviews: 128,
+    color: "Stone / Onyx",
+    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Wireless over-ear headphones in a warm studio"
+  },
+  {
+    id: "arc-speaker",
+    name: "Arc Bluetooth Speaker",
+    category: "Audio",
+    label: "New",
+    description: "A compact speaker with a surprisingly spacious sound. The tactile woven finish and simple controls make it feel at home in any room.",
+    price: 129,
+    rating: 4.8,
+    reviews: 76,
+    color: "Sand",
+    image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Minimal portable speaker on a neutral background"
+  },
+  {
+    id: "weekender-bag",
+    name: "Canvas Weekender",
+    category: "Accessories",
+    label: "Staff pick",
+    description: "A considered carryall for quick getaways. Made from sturdy recycled canvas with a roomy interior, thoughtful pockets, and comfortable handles.",
+    price: 148,
+    rating: 4.7,
+    reviews: 92,
+    color: "Olive",
+    image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Durable canvas backpack ready for a weekend trip"
+  },
+  {
+    id: "everyday-watch",
+    name: "Everyday Watch",
+    category: "Wearables",
+    label: "",
+    description: "Quietly confident design with a clean dial, reliable movement, and a soft interchangeable strap. An everyday essential built to last.",
+    price: 215,
+    originalPrice: 260,
+    rating: 4.9,
+    reviews: 54,
+    color: "Silver / Ink",
+    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Minimal wristwatch with a dark strap"
+  },
+  {
+    id: "ceramic-table-lamp",
+    name: "Ceramic Table Lamp",
+    category: "Home",
+    label: "Limited",
+    description: "Soft, ambient light for slow evenings. A sculptural ceramic base and natural linen shade give this lamp its understated character.",
+    price: 176,
+    rating: 4.8,
+    reviews: 41,
+    color: "Chalk",
+    image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Warm table lamp lighting a calm living space"
+  },
+  {
+    id: "everyday-sneakers",
+    name: "Everyday Sneakers",
+    category: "Wearables",
+    label: "Bestseller",
+    description: "Lightweight, versatile sneakers with a breathable upper and cushioned sole. Made for the long way home and every small detour.",
+    price: 112,
+    rating: 4.6,
+    reviews: 203,
+    color: "Cloud",
+    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Comfortable low-profile everyday sneakers"
+  },
+  {
+    id: "weekend-sunglasses",
+    name: "Weekend Sunglasses",
+    category: "Accessories",
+    label: "",
+    description: "A flattering, easy-to-wear frame with polarized lenses for clear, comfortable days outside. Comes in a protective recycled case.",
+    price: 84,
+    originalPrice: 98,
+    rating: 4.7,
+    reviews: 67,
+    color: "Tortoise",
+    image: "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Classic sunglasses with a warm tortoiseshell frame"
+  },
+  {
+    id: "pour-over-set",
+    name: "Pour-over Coffee Set",
+    category: "Home",
+    label: "New",
+    description: "A simple ritual, made better. This hand-finished ceramic dripper and matching cup bring out the best in your morning coffee.",
+    price: 68,
+    rating: 4.9,
+    reviews: 33,
+    color: "Oat",
+    image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=85",
+    imageAlt: "Fresh coffee poured into a ceramic cup"
+  }
+];
+
+export const categories = ["All", "Audio", "Home", "Wearables", "Accessories"];
