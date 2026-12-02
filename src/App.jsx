@@ -33,7 +33,7 @@ export default function App() {
 
   function addProduct(product) {
     addItem(product.id);
-    setToast(`${product.name} added to your bag`);
+    setToast(`${product.name} added to your cart`);
     window.setTimeout(() => setToast(""), 2400);
   }
 

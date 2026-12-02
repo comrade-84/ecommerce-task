@@ -23,7 +23,7 @@ export default function ProductCard({ product, onView, onAdd }) {
       </div>
       <div className="product-card-bottom">
         <span className="rating"><span aria-hidden="true">★</span> {product.rating} <span className="review-count">({product.reviews})</span></span>
-        <button className="add-small" type="button" onClick={() => onAdd(product)} aria-label={`Add ${product.name} to bag`}>+</button>
+        <button className="add-small" type="button" onClick={() => onAdd(product)} aria-label={`Add ${product.name} to cart`}>+</button>
       </div>
     </article>
   );

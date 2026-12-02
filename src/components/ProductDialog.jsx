@@ -30,8 +30,8 @@ export default function ProductDialog({ product, onClose, onAdd }) {
           <p className="modal-description">{product.description}</p>
           <div className="modal-color"><span>Color</span><strong>{product.color}</strong></div>
           <div className="modal-price"><strong>${product.price}</strong>{isDiscounted && <del>${product.originalPrice}</del>}</div>
-          <button className="button button-dark add-to-bag" type="button" onClick={() => onAdd(product)}>
-            Add to bag <span>${product.price}</span>
+          <button className="button button-dark add-to-cart" type="button" onClick={() => onAdd(product)}>
+            Add to cart <span>${product.price}</span>
           </button>
           <p className="shipping-note">Complimentary shipping on orders over $100.</p>
         </div>

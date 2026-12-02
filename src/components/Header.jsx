@@ -33,8 +33,18 @@ export default function Header({ query, onQueryChange, onCartClick, cartCount })
         >
           ⌕
         </button>
-        <button className="cart-button" type="button" onClick={onCartClick}>
-          <span>Bag</span><span className="cart-count">{cartCount}</span>
+        <button
+          className="cart-button"
+          type="button"
+          onClick={onCartClick}
+          aria-label={`Shopping cart, ${cartCount} ${cartCount === 1 ? "item" : "items"}`}
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 2-1.6L21.5 8H6" />
+            <circle cx="10" cy="20" r="1" />
+            <circle cx="18" cy="20" r="1" />
+          </svg>
+          <span>Cart</span><span className="cart-count" aria-hidden="true">{cartCount}</span>
         </button>
       </div>
     </header>

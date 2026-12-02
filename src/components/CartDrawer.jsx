@@ -38,9 +38,9 @@ export default function CartDrawer({
         <header className="drawer-header">
           <div>
             <span className="eyebrow">YOUR SELECTION</span>
-            <h2 id="cart-title">{stage === "checkout" ? "Checkout" : stage === "success" ? "Order placed" : `Your bag (${itemCount})`}</h2>
+            <h2 id="cart-title">{stage === "checkout" ? "Checkout" : stage === "success" ? "Order placed" : `Your cart (${itemCount})`}</h2>
           </div>
-          <button className="modal-close" type="button" onClick={onClose} aria-label="Close bag">×</button>
+          <button className="modal-close" type="button" onClick={onClose} aria-label="Close cart">×</button>
         </header>
 
         {stage === "success" ? (
@@ -53,7 +53,7 @@ export default function CartDrawer({
           </div>
         ) : stage === "checkout" ? (
           <form className="checkout-form" onSubmit={submitOrder}>
-            <button className="back-to-bag" type="button" onClick={onCheckout}>← Back to bag</button>
+            <button className="back-to-cart" type="button" onClick={onCheckout}>← Back to cart</button>
             <p className="checkout-heading">Shipping details</p>
             <label>Full name<input name="name" autoComplete="name" required placeholder="Your name" /></label>
             <label>Email address<input name="email" type="email" autoComplete="email" required placeholder="you@example.com" /></label>
@@ -95,8 +95,12 @@ export default function CartDrawer({
                 </article>
               )) : (
                 <div className="empty-cart">
-                  <span className="empty-bag">○</span>
-                  <h3>Your bag is taking a breather.</h3>
+                  <svg className="empty-cart-icon" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 4h2l2.2 10.1a2 2 0 0 0 2 1.6h8.7a2 2 0 0 0 2-1.6L21.5 8H6" />
+                    <circle cx="10" cy="20" r="1" />
+                    <circle cx="18" cy="20" r="1" />
+                  </svg>
+                  <h3>Your cart is empty.</h3>
                   <p>Add a few everyday favorites and they’ll show up here.</p>
                   <button className="button button-dark" type="button" onClick={onClose}>Explore the collection</button>
                 </div>
